@@ -1,0 +1,15 @@
+{
+  "name": "claude-resumidor-cli",
+  "version": "1.0.0",
+  "description": "CLI simples em Node.js que consome a API da Anthropic (Claude) para resumir textos.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Alex Sandro do Prado",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  }
+}
